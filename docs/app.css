@@ -1,0 +1,36 @@
+html{scroll-behavior:auto!important;scroll-padding-top:82px}
+body{margin:0!important;padding:0!important;background:#f6f5fb;color:#14265c}
+.desktop-index,.mobile-menu,.away,.hero nav,body .shortcuts a[hidden]{display:none!important}
+body .reading-layout,body main{display:block!important;max-width:1120px!important;width:100%!important;padding:0!important;margin:auto!important}
+body main{padding:24px!important;box-sizing:border-box}
+.top{background:white;position:sticky;top:0;z-index:90;border-bottom:1px solid #e1deea}
+.top>div,.brand,.tabs,.under,.actions,.links{display:flex;align-items:center;gap:12px}
+.top>div,.under{justify-content:space-between;max-width:1072px;margin:auto;padding:14px 24px}
+.top a,.actions a,.tile,.links a{text-decoration:none!important;color:#14265c;font-weight:600}
+.brand{font-size:23px;letter-spacing:1px}.brand img{border-radius:11px}
+.tabs a,.actions a,.links a{padding:10px 16px;border-radius:12px}
+.tabs .active,.tabs a:hover{background:#eee7fa;color:#67349b}
+.banner{display:grid;grid-template-columns:55% 45%;overflow:hidden;border-radius:26px;background:linear-gradient(115deg,#112957,#532580);color:white}
+.banner>div:first-child{padding:clamp(22px,4vw,48px)}
+.banner b{color:#ffd39e;font-size:12px;letter-spacing:1px}
+.banner h1{font-size:clamp(34px,5vw,62px);letter-spacing:-.04em;line-height:1.04;color:white;margin:20px 0}
+.banner p{color:white;text-align:left;max-width:38ch;line-height:1.45}
+.art{position:relative}.art img{position:absolute;width:100%;height:100%;object-fit:cover;inset:0}
+.actions,.links{flex-wrap:wrap;margin-top:22px}
+.actions a{background:#ffb365;color:#172444;border:1px solid transparent}
+.actions a+a{color:white;background:transparent;border-color:#c3b4df}
+.under{padding:26px 0 14px}.under h2{margin:0;font-size:24px}
+#status,.notice{font-size:13px;color:#51627a}
+#fast,body .shortcuts{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:12px 0}
+body .tile,body .shortcuts .tile{display:flex;flex-direction:column;align-items:start;gap:4px;background:white;border-radius:16px;border:1px solid #e6e2ef;overflow:hidden;padding:0 0 16px;color:#162957;text-align:left}
+.tile img{width:100%;aspect-ratio:2.1;object-fit:cover;margin-bottom:9px}
+.tile strong,.tile span{padding:0 14px}.tile span{font-size:14px;font-weight:400;color:#5a477a}
+.tile:hover{box-shadow:0 4px 18px #24125320}
+.links a{background:#eae5f5;font-size:15px}
+body main .card,body main .chapter,body main #actividades,body main #portada{max-width:100%;margin:0 auto 18px}
+#portada img{max-height:70vh;object-fit:contain}
+body main .card{max-width:810px}
+@media(max-width:740px){
+body main{padding:14px!important}.top>div{padding:10px;gap:4px}.brand{font-size:0;gap:0}.brand img{width:32px;height:32px}.tabs{gap:0}.tabs a{font-size:14px;padding:10px 7px}.banner{display:flex;flex-direction:column-reverse}.art{height:150px}.banner h1{margin:12px 0}.banner b{font-size:10px}.actions{gap:7px}.actions a{padding:11px 9px;font-size:14px}.under h2{font-size:19px}#status{font-size:11px}#fast,body .shortcuts{grid-template-columns:1fr;gap:10px}body .tile,body .shortcuts .tile{display:grid;grid-template-columns:32% auto;grid-template-rows:auto auto;padding:0;align-items:end;gap:0}.tile img{grid-row:1/3;height:100%;min-height:96px;margin:0}.tile span{align-self:start;padding-bottom:8px}.tile strong{padding-top:8px}.links{gap:6px}.links a{flex:auto}
+}
+nav[aria-label="Navegación principal"]{display:none!important}.art img{object-position:center 25%}.top{border-top:4px solid #ff8c35}

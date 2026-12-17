@@ -1,0 +1,1 @@
+{"name": "PAUSA \u00b7 Aula universitaria", "short_name": "PAUSA", "display": "standalone", "scope": "./", "start_url": "./", "theme_color": "#14265c", "background_color": "#f6f5fb", "lang": "es", "icons": [{"src": "p192.png", "sizes": "192x192", "type": "image/png"}, {"src": "p512.png", "sizes": "512x512", "type": "image/png"}]}
