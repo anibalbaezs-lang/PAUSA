@@ -1,15 +1,17 @@
-# PAUSA · Aula universitaria
-Proyecto PIE-INT 2025-06. ULPGC y ULL.
+# PAUSA · ULPGC / ULL
+PIE-INT 2025-06
 
-## Revisión
-En un ordenador, abre docs/index.html para revisar la interfaz. Para probar el modo sin conexión, ejecuta desde la raíz del proyecto `python -m http.server 8080 --bind 127.0.0.1 --directory docs` y abre http://127.0.0.1:8080/ . Espera a que aparezca «Disponible sin conexión» antes de desconectar.
+## Español
+Guía de pausas activas en la universidad. El selector ES / EN cambia el idioma y el PDF. La primera visita utiliza las preferencias del navegador. Se puede enlazar directamente con `?lang=es` o `?lang=en`.
 
-Para probar en iPhone y Android, sirve docs/ en un alojamiento HTTPS con acceso restringido al equipo. Abre la URL en Safari o Chrome. En iPhone, usa Compartir y Añadir a pantalla de inicio. No uses la vista previa de Archivos para ejecutar la aplicación.
+## English
+A practical guide to active breaks in higher education. Use ES / EN to switch languages and download the corresponding PDF. The app remembers your choice when browser storage is available.
 
-## GitHub
-Crea un repositorio privado vacío, por ejemplo pausa-aula. Sube README.md y docs/ conservando su estructura. Mantén Pages desactivado durante la revisión. Antes de publicar, confirma los permisos y la licencia con el equipo. La ruleta se encuentra en la aplicación. Distribuye su URL HTTPS para utilizarla en móviles y tabletas.
+## Prueba privada / Private preview
+`python -m http.server 8080 --bind 127.0.0.1 --directory docs`
 
-Una vez autorizada la publicación y revisada la visibilidad, utiliza la rama main y la carpeta /docs como origen de Pages. La aplicación emplea rutas relativas y funciona bajo un subdirectorio. En cada entrega cambia el sufijo de cacheName en docs/sw.js y actualiza la lista de recursos si cambia el inventario.
- 
-## Privacidad
-La ronda se guarda localmente por navegador. El contenido en caché puede permanecer en el dispositivo tras cerrar la sesión. En equipos compartidos borra los datos del sitio tras la prueba. El modo sin conexión requiere que el navegador permita guardar los recursos. Para verificarlo recarga la URL sin red.
+http://127.0.0.1:8080/
+
+Para móviles, utiliza un servidor HTTPS privado. Espera al aviso «Disponible sin conexión». Para GitHub Pages, cuando se autorice la publicación, utiliza la rama main y la carpeta /docs.
+
+For mobile testing, use a private HTTPS server. Wait for “Available offline” before disconnecting. For GitHub Pages, once approved for release, select main and /docs.
