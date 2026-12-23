@@ -197,7 +197,7 @@ if(inEnglish){
 const zenP=document.getElementById('zenP');
 zenP.textContent=inEnglish?'Download PDFs on Zenodo ↗':'Descargar PDF en Zenodo ↗';
 const ftP=document.createElement('footer');ftP.id='citP';
-ftP.innerHTML=`<a href="https://doi.org/10.5281/zenodo.25546247" target="_blank" rel="noopener">DOI · 10.5281/zenodo.25546247 ↗</a><details><summary>${inEnglish?'Cite this resource':'Citar este recurso'}</summary><p id="refP">Báez-Suárez, A., Suárez-Rodríguez, V. G., Rodríguez Pérez, A. E., Trujillo Hernández, F. J., Fernández González, J. P., &amp; Krasucki, C. P. (2026). <i>${inEnglish?'PAUSA. A practical guide to active breaks in higher education':'PAUSA. Guía práctica de pausas activas en la universidad'}</i>. Zenodo. https://doi.org/10.5281/zenodo.25546247</p><button id="copyP">${inEnglish?'Copy citation':'Copiar cita'}</button> <span role="status" id="msgP"></span></details>`;
+ftP.innerHTML=`<a href="https://doi.org/10.5281/zenodo.25546247" target="_blank" rel="noopener">DOI · 10.5281/zenodo.25546247 ↗</a><details><summary>${inEnglish?'Cite this resource':'Citar este recurso'}</summary><p id="refP" lang="es">Báez-Suárez, A., Suárez-Rodríguez, V., Rodriguez-Perez, A., Trujillo Hernández, F. J., Fernandez Gonzalez, J., &amp; Krasucki, C. P. (2026). <i>PAUSA. Programa de Activación Universitaria para la Salud y el Aprendizaje. Guía práctica de pausas activas en la universidad</i> (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25546247</p><button id="copyP">${inEnglish?'Copy citation':'Copiar cita'}</button> <span role="status" id="msgP"></span></details>`;
 document.body.append(ftP);
 document.getElementById('copyP').onclick=async()=>{
  const ref=document.getElementById('refP'),msg=document.getElementById('msgP');
